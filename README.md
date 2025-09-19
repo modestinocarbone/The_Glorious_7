@@ -13,7 +13,7 @@ Each file is an example of a programming idea: a small detail in a big painting,
 - **Cell_aut.c** — Compact cellular automata implementation (I recommend reading *A New Kind of Science* by Stephen Wolfram). Life is randomness and rules, but both are the face of the same ubiquitous reality.  
 - **FFT.c** — An 8-sample FFT, in the James Cooley and John Tukey shiny old-school fashion. The fundamentals are important, milestones are important.  
 - **Postfix.c** — A postfix expression parser taken from the Danish and most efficient formalism. Why don’t people use that?  
-- **Shaper.c** — A 3D file manipulator. A bit of an out-of-track program, a happy deviation, a day off, a trip in the countryside.
+- **Shaper.c** — A 3D file manipulator. A bit of an out-of-track program, a happy detour, a day off, a trip in the countryside.
 
 ---
 
