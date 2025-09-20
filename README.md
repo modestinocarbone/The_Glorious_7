@@ -1,7 +1,7 @@
 ## The Glorious 7
 
 Seven C programs in a golden selection, like 7 tracks of a concept album or a small progressive EP.  
-Each file is an example of a programming idea: a small detail in a big painting, a bottle of wine in a cantina.
+Each file is an example of a programming idea: a small detail in a big painting, a bottle of wine in a cellar.
 
 ---
 
